@@ -1,0 +1,40 @@
+.colors{
+    color: #ad8b3a;
+}
+.font{
+    font-family: serif;
+    text-transform: uppercase;
+}
+.hero{
+    background-image: url("../images/1.png");
+    background-size: cover;
+    width: 100%;
+    min-height: 32vw;
+    height: auto;
+}
+.c1:hover .hero{
+    background-image: url("../images/2.png");
+    background-size: cover;
+}
+.c1:hover{
+    background-color: rgba(255,255,255,.7);
+}
+.c1:hover div{
+    visibility: visible;
+    
+}
+.c1:hover>.hideHover{
+    visibility: hidden;
+
+}
+.hide{
+    visibility: hidden;
+}
+.a{
+    top: 70%;
+    left: 10%;
+}
+.b{
+top: 78%;
+left: 10%;
+}
